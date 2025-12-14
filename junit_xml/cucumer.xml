@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="1" time="53.479396">
+<testcase classname="Search Hotels in MakeMyTrip" name="Verify Hotels Page in MakemyTrip" time="53.479396">
+<system-out><![CDATA[Given User Open Browser.....................................................passed
+When Click on Randoms place.................................................passed
+And Click on Hotels Tab.....................................................passed
+And Select Mumbai from drop down............................................passed
+Then Verify the Hotels Page.................................................passed
+And Close the search hotels Browser.........................................passed
+]]></system-out>
+</testcase>
+</testsuite>
